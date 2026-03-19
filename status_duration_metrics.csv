@@ -1,0 +1,4 @@
+transition,avg_days,median_days
+diagnosed → treatment_started,21.968375,22.0
+treatment_started → under_treatment,22.032905,22.0
+under_treatment → recovered,22.01437,22.0

@@ -1,0 +1,382 @@
+[
+    {
+        "IndicatorCode": "TB_1",
+        "IndicatorName": "Tuberculosis treatment coverage",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_dst_rlt_ret_pct",
+        "IndicatorName": "Previously treated cases tested for RR-/MDR-TB (%)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_lab_cul_5m",
+        "IndicatorName": "Laboratories providing tuberculosis diagnostic services using culture (per 5 million population)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_lab_dst_5m",
+        "IndicatorName": "Laboratories providing drug susceptibility testing (DST) (per 5 million population)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_mdr_tx",
+        "IndicatorName": "Cases started on MDR-TB treatment",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_new_snep_tsr",
+        "IndicatorName": "Treatment success rate for new pulmonary smear-negative and extrapulmonary tuberculosis cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_newinc",
+        "IndicatorName": "Tuberculosis - new and relapse cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_dst_rlt_new_pct",
+        "IndicatorName": "New cases tested for RR-/MDR-TB (%)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_lab_sm_100k",
+        "IndicatorName": "Laboratories providing tuberculosis diagnostic services using sputum smear microscopy (per 100 000 population)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_notified",
+        "IndicatorName": "Total number of notified TB cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_ret_tsr",
+        "IndicatorName": "Treatment success rate: previously treated TB cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_new_tsr",
+        "IndicatorName": "Treatment success rate: new TB cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_tbhiv_tsr",
+        "IndicatorName": "Treatment success rate: HIV-positive TB cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_e_inc_num_014",
+        "IndicatorName": "Number of incident tuberculosis cases in children aged 0 - 14",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_e_inc_tbhiv_100k",
+        "IndicatorName": "Incidence of tuberculosis (per 100 000 population) (HIV-positive cases)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_e_mdr_num",
+        "IndicatorName": "Estimated MDR-TB cases among notified pulmonary TB cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_e_prev_num",
+        "IndicatorName": "Number of prevalent tuberculosis cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_xdr_tsr",
+        "IndicatorName": "Treatment success rate: XDR-TB cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_conf_mdr_tx_pct",
+        "IndicatorName": "Confirmed cases of MDR-TB started treatment for MDR-TB (%)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_e_inc_tbhiv_num",
+        "IndicatorName": "Number of incident tuberculosis cases,  (HIV-positive cases)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_hiv_art_pct",
+        "IndicatorName": "HIV-positive TB patients on ART (antiretroviral therapy) (%)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_hiv_cpt_pct",
+        "IndicatorName": "HIV-positive TB patients on CPT (co-trimoxazole preventive therapy) (%)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_hivtest_pos_pct",
+        "IndicatorName": "Tested TB patients HIV-positive (%)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_new_snuoth",
+        "IndicatorName": "TB new snuoth",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ret_oth",
+        "IndicatorName": "Retreatment cases: other",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ret_rel_labconf",
+        "IndicatorName": "Relapse cases: Pulmonary, bacteriologically confirmed",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ret_tad",
+        "IndicatorName": "Retreatment cases: treatment after default (pulmonary smear and/or culture positive)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_mdr",
+        "IndicatorName": "Confirmed cases of MDR-TB",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_new_ep",
+        "IndicatorName": "New cases: extrapulmonary",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_new_labconf",
+        "IndicatorName": "New or unknown treatment history cases: Pulmonary, bacteriologically confirmed",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_new_sn",
+        "IndicatorName": "New cases: pulmonary smear-negative",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ret_rel_ep",
+        "IndicatorName": "Relapse cases: extrapulmonary",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_e_inc_num",
+        "IndicatorName": "Number of incident tuberculosis cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ret_taf",
+        "IndicatorName": "Retreatment cases: treatment after failure (pulmonary smear and/or culture positive)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_e_mort_exc_tbhiv_num",
+        "IndicatorName": "Number of deaths due to tuberculosis, excluding HIV",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_new_oth",
+        "IndicatorName": "New cases: other",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_new_su",
+        "IndicatorName": "New cases: pulmonary smear unknown/not done",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_newret_oth",
+        "IndicatorName": "Treatment history unknown",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ret_rel_clindx",
+        "IndicatorName": "Relapse cases: Pulmonary, clinically diagnosed",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_tot_newrel",
+        "IndicatorName": "Tuberculosis - new and relapse cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_treatment_coverage",
+        "IndicatorName": "xxx",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_sldst_avail",
+        "IndicatorName": "Second-line drug susceptibility testing (DST) available",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_rr_mdr",
+        "IndicatorName": "Confirmed cases of RR-/MDR-TB",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_c_mdr_tsr",
+        "IndicatorName": "Treatment success rate for patients treated for MDR-TB (%)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_effective_treatment_coverage",
+        "IndicatorName": "Tuberculosis effective treatment coverage (%)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_hivtest_pct",
+        "IndicatorName": "TB patients with known HIV status (%)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_new_clindx",
+        "IndicatorName": "New or unknown treatment history cases: Pulmonary, clinically diagnosed",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_new_snsuoth",
+        "IndicatorName": "New cases: Pulmonary, smear-negative/unknown/not done and other new cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_new_sp",
+        "IndicatorName": "New cases: Pulmonary, smear-positive",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ret_nrel",
+        "IndicatorName": "Previously treated  cases, excluding relapse",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ret_rel",
+        "IndicatorName": "Relapse cases (pre-2013 definition)",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_cc_prct_Q5",
+        "IndicatorName": "Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q5 (highest) income or expenditure quantile.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_notif_num",
+        "IndicatorName": "Number of people notified with new episode of TB in a given year",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_cc_prct_Q1",
+        "IndicatorName": "Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q1 (lowest) income or expenditure quantile.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_cc_prct_DRTB",
+        "IndicatorName": "Percentage of TB-affected households facing costs >20% of household income or expenditure due to DR-TB.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_Notification_agesex_num",
+        "IndicatorName": "The number of new and relapse cases of tuberculosis detected in a given year by age and sex",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ps_prev_bc_100k_byagegroup",
+        "IndicatorName": "Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by age group",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_rdst_num_prct",
+        "IndicatorName": "The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_cc_prct_Q3",
+        "IndicatorName": "Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q3 income or expenditure quantile.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_notif_num_labconf",
+        "IndicatorName": "Number of people diagnosed with new episode of pulmonary TB who are bacteriologically confirmed.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ps_prev_bc_100k_bysex_sp",
+        "IndicatorName": "Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by sex.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_drs_rr_prct",
+        "IndicatorName": "Prevalence of rifampicin resistance among pulmonary TB cases.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ps_prev_bc_100k_byagegroup_sp",
+        "IndicatorName": "Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by age group",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_notif_num_newrel_clindx",
+        "IndicatorName": "Number of people diagnosed with new episode of pulmonary TB who are clinically diagnosed.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_sb",
+        "IndicatorName": "Standards and benchmarks for TB and vital registration system surveillance",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_rdst_num",
+        "IndicatorName": "The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ps_prev_bc_100k_bysex",
+        "IndicatorName": "Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_cc_prct",
+        "IndicatorName": "Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ps_prev_bc_100k_sp",
+        "IndicatorName": "Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_e_inc_rr_num",
+        "IndicatorName": "Estimated number of MDR/RR-TB incident cases",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_notif_num_newrel_ep",
+        "IndicatorName": "Number of people diagnosed with new episode of pulmonary TB who have extrapulmonary TB.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_cc_prct_Q4",
+        "IndicatorName": "Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q4 income or expenditure quantile.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_cc_prct_DSTB",
+        "IndicatorName": "Percentage of TB-affected households facing costs >20% of household income or expenditure due to DS-TB.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_notif_num_agesex",
+        "IndicatorName": "Number of people diagnosed with new episode TB who by age group and sex.",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_ps_prev_bc_100k",
+        "IndicatorName": "Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population",
+        "Language": "EN"
+    },
+    {
+        "IndicatorCode": "TB_cc_prct_Q2",
+        "IndicatorName": "Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q2 income or expenditure quantile.",
+        "Language": "EN"
+    }
+]
